@@ -10,3 +10,6 @@ OpenSound is a high-performance Android soundboard built with user privacy and s
 - **Low-Latency Playback:** Instant audio retriggering with single-channel exclusive playback (pressing a new sound immediately stops the previous one).
 - **Peer-to-Peer Sound Sharing:** Share and import soundboards offline without an internet connection using animated dynamic QR codes or Android NFC Beam (Host Card Emulation).
 - **Full Tile Customization:** Assign custom sound files (WAV, MP3, OGG) or record voice clips directly inside the app.
+
+### Feedback & Suggestions
+Have an idea for a new feature, improvement, or bug fix? Please share your suggestions by [opening an issue](https://github.com/NopeProsOnly/OpenSound/issues).
