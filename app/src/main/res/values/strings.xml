@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenSound</string>
+    <string name="nfc_aid_desc">OpenSound Sound Sharing</string>
+    <string name="nfc_service_desc">OpenSound NFC Beam Service</string>
+</resources>
